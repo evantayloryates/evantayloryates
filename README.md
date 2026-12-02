@@ -45,3 +45,5 @@ CONTACT
        linkedin   →  linkedin.com/in/evantayloryates
        github     →  github.com/evantayloryates
 ```
+
+[Personal site](https://taylor.yates.live/)
