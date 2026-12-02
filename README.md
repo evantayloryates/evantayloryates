@@ -40,7 +40,10 @@ OUTPUT
        easier to find and fix.
 
 CONTACT
+       website    →  taylor.yates.live
        email      →  evantayloryates@gmail.com
        linkedin   →  linkedin.com/in/evantayloryates
        github     →  github.com/evantayloryates
 ```
+
+[Personal site](https://taylor.yates.live/)
